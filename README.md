@@ -7,7 +7,7 @@ Power electronics, embedded systems, quantitative modeling, and applied AI.
 
 #### Current Focus
 
-- **CryoResonance (FrostGrid)** — Non-invasive pure-AC resonant internal-heating retrofit for cold-soaked 48 V LiFePO₄ battery racks (`0.00 A` net DC, Rev 3 STM32G474 bench architecture). Live 3D prototype and system model on [yersultan.me](https://yersultan.me).
+- **CryoResonance (FrostGrid)** — Non-invasive pure-AC resonant internal-heating retrofit for cold-soaked 48 V LiFePO₄ battery racks (`0.00 A` net DC, Rev 3 STM32G474 bench architecture). Live 3D prototype and system model on [yersultan.me](https://yersultan.me/projects/cryoresonance).
 
 #### Selected Public Repositories
 
